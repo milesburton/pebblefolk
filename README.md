@@ -11,7 +11,7 @@ a few jobs to get enough of them home through the glowing door:
 
 Click a pebble to give it the selected job. **P** or Space pauses, **F** fast-forwards, **R** restarts.
 
-Play it: <https://milesburton.github.io/pebblefolk/>
+Play it: <https://milesburton.com/pebblefolk/>
 
 An original game in the genre of the early-90s "lead the walkers" puzzlers. The name, characters,
 art and levels are all our own.
