@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pebblefolk</title>
+    <meta
+      name="description"
+      content="Guide a stream of pebblefolk home by handing out jobs: block, dig and build."
+    />
+  </head>
+  <body>
+    <header class="bar top">
+      <h1>Pebblefolk</h1>
+      <span id="level-name" class="level"></span>
+      <dl class="stats">
+        <div>
+          <dt>To come</dt>
+          <dd id="stat-left">0</dd>
+        </div>
+        <div>
+          <dt>Out</dt>
+          <dd id="stat-out">0</dd>
+        </div>
+        <div>
+          <dt>Home</dt>
+          <dd id="stat-home">0</dd>
+        </div>
+        <div>
+          <dt>Time</dt>
+          <dd id="stat-time">0:00</dd>
+        </div>
+      </dl>
+    </header>
+    <main>
+      <canvas
+        id="world"
+        aria-label="The level. Click a pebble to give it the selected job."
+      ></canvas>
+      <section id="panel" class="panel" hidden>
+        <h2 id="panel-title"></h2>
+        <p id="panel-body"></p>
+        <button id="panel-action" class="primary" type="button"></button>
+      </section>
+    </main>
+    <footer class="bar bottom">
+      <div class="jobs" role="group" aria-label="Jobs">
+        <button id="job-blocker" type="button" title="Stands still and turns others round (1)">
+          <span class="key">1</span> Blocker <span class="count">0</span>
+        </button>
+        <button id="job-digger" type="button" title="Digs straight down through earth (2)">
+          <span class="key">2</span> Digger <span class="count">0</span>
+        </button>
+        <button id="job-builder" type="button" title="Lays a rising bridge of 12 bricks (3)">
+          <span class="key">3</span> Builder <span class="count">0</span>
+        </button>
+      </div>
+      <div class="controls">
+        <button id="pause" type="button" title="Pause (P or Space)">Pause</button>
+        <button id="fast" type="button" title="Fast forward (F)">Fast</button>
+        <button id="restart" type="button" title="Restart (R)">Restart</button>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
