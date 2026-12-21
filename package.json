@@ -22,7 +22,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@vitest/coverage-v8": "^5.1.0",
-    "eslint": "^10.14.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.1.8",
     "fallow": "^3.53.0",
     "markdownlint-cli2": "0.24.2",
